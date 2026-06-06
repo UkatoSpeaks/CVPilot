@@ -1,0 +1,50 @@
+# CrewAI
+crewai
+crewai-tools
+
+# FastAPI
+fastapi
+uvicorn[standard]
+
+# Environment Variables
+python-dotenv
+
+# Mistral AI
+mistralai
+
+# PDF Processing
+pypdf
+pdfplumber
+PyPDF2
+
+# Data Validation
+pydantic
+
+# HTTP Requests
+requests
+httpx
+
+# Web Search
+duckduckgo-search
+
+# Web Scraping
+beautifulsoup4
+lxml
+
+# Database (MongoDB)
+pymongo
+motor
+
+# Utilities
+python-multipart
+aiofiles
+
+# Logging & Monitoring
+rich
+
+# Optional ATS Scoring & NLP
+nltk
+spacy
+
+# Date Handling
+python-dateutil
